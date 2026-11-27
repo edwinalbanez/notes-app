@@ -25,7 +25,8 @@ export const addNote = async (content: string, important: boolean) => {
 
 export const getNoteById = async(id: number) => {
   return db.query.notes.findFirst({
-    where: eq(notes.id, id)
+    where: eq(notes.id, id),
+    with: { user: true}
   })
 }
 

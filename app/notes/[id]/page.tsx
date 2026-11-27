@@ -19,6 +19,7 @@ const NotePage = async ({ params }: { params: Promise<{ id: string }> }) => {
         <button type="submit">
           {note.important ? "Mark as not important" : "Mark as important"}
         </button>
+        <p> <strong>User: </strong>  {note.user.name} </p>
       </form>
     </div>
   )
